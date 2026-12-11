@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+
 ## [0.3.0] - 2026-12-10
 ### Added
 - Connection: Show connection errors on the Connectors card, and keep showing the connection owner when their account connection breaks. [#53596]
@@ -34,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial version: standalone plugin that loads the Jetpack Agents Manager package.
 
+[0.4.0-alpha]: https://github.com/Automattic/agents-manager/compare/v0.3.0...v0.4.0-alpha
 [0.3.0]: https://github.com/Automattic/agents-manager/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/Automattic/agents-manager/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/Automattic/agents-manager/compare/v0.1.0...v0.1.2
