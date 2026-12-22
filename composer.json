@@ -1,15 +1,22 @@
 {
 	"name": "automattic/agents-manager-plugin",
 	"description": "Standalone plugin that loads the Jetpack Agents Manager package.",
-	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
+	"type": "wordpress-plugin",
 	"require": {
-		"automattic/jetpack-agents-manager": "^0.13.1",
-		"automattic/jetpack-autoloader": "^6.0.4",
-		"automattic/jetpack-composer-plugin": "^5.0.1"
+		"automattic/jetpack-agents-manager": "^0.13.2-alpha",
+		"automattic/jetpack-autoloader": "^6.0.5-alpha",
+		"automattic/jetpack-composer-plugin": "^5.0.2-alpha"
 	},
 	"minimum-stability": "dev",
 	"prefer-stable": true,
+	"config": {
+		"allow-plugins": {
+			"automattic/jetpack-autoloader": true,
+			"automattic/jetpack-composer-plugin": true
+		},
+		"autoloader-suffix": "a0c8b4b8a21285954dcfaae4c85e8ab2_agents_managerⓥ0_4_1_alpha"
+	},
 	"extra": {
 		"autorelease": true,
 		"beta-plugin-slug": "agents-manager",
@@ -18,12 +25,5 @@
 		},
 		"mirror-repo": "Automattic/agents-manager",
 		"release-branch-prefix": "agents-manager"
-	},
-	"config": {
-		"allow-plugins": {
-			"automattic/jetpack-autoloader": true,
-			"automattic/jetpack-composer-plugin": true
-		},
-		"autoloader-suffix": "a0c8b4b8a21285954dcfaae4c85e8ab2_agents_managerⓥ0_4_1_alpha"
 	}
 }
