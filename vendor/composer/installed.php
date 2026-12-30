@@ -40,7 +40,7 @@
         'automattic/jetpack-agents-manager' => array(
             'pretty_version' => '0.14.0',
             'version' => '0.14.0.0',
-            'reference' => 'e33e6274109635eef303e161cd1f386026c5cfaf',
+            'reference' => 'f5c80c5f24e942b0d86db3df0af645fc22289596',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-agents-manager',
             'aliases' => array(),
@@ -74,9 +74,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.25.0',
-            'version' => '9.25.0.0',
-            'reference' => 'dcc7e0ecaa47b2b867cb42f39ca16fbdcf3a9fc3',
+            'pretty_version' => '9.25.1-alpha.1798649901',
+            'version' => '9.25.1.0-alpha1798649901',
+            'reference' => 'b2f5af6a69bc04430cc8f350382920a0e1369822',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
