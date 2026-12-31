@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Hide the "Knowledge and memory" link on sites that have no Guidelines page.
+
 ## [0.4.0] - 2026-12-17
 ### Added
 - Respect the setting that turns off the site tools for AI agents in your browser. When the setting can't be read, the site tools stay off. [#56200]

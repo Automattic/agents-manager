@@ -4,7 +4,7 @@
 	"license": "GPL-2.0-or-later",
 	"type": "wordpress-plugin",
 	"require": {
-		"automattic/jetpack-agents-manager": "^0.14.0",
+		"automattic/jetpack-agents-manager": "^0.14.1-alpha",
 		"automattic/jetpack-autoloader": "^6.0.5",
 		"automattic/jetpack-composer-plugin": "^5.0.2"
 	},
